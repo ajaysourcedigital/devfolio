@@ -153,6 +153,7 @@ You can deploy devfolio with just a few clicks:
 
 <a href="https://vercel.com/new/git/external?repository-url=https%3A%2F%2Fgithub.com%2FRyanFitzgerald%2Fdevfolio&project-name=devfolio&repository-name=devfolio"><img src="https://vercel.com/button" alt="Vercel"/></a>
 [![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=RyanFitzgerald/devfolio&type=static&buildCmd=npm+run+build&outputDir=dist)
+[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=RyanFitzgerald/devfolio&type=static&buildCmd=npm+run+build&outputDir=dist)
 
 As with Netlify, the deployment can be also done manually following identical settings.
 
